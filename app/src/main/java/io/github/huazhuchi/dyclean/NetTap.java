@@ -1,4 +1,4 @@
-package cn.basiker;
+package io.github.huazhuchi.dyclean;
 
 import android.content.Context;
 import android.content.Intent;

@@ -1,4 +1,4 @@
-package cn.basiker;
+package io.github.huazhuchi.dyclean;
 
 import android.app.Application;
 import android.content.BroadcastReceiver;
@@ -18,7 +18,7 @@ public class DouyinCleanerModule extends XposedModule {
     static final String TAG = "DyCleaner";
 
     /** 模块 App（也是广播接收方）的包名 */
-    static final String MODULE_PKG = "cn.basiker";
+    static final String MODULE_PKG = "io.github.huazhuchi.dyclean";
     /** 目标包名：如与手机上的实际包名不符，先改这里（用设置-应用信息或 pm list packages 看）。 */
     static final String TARGET = "com.ss.android.ugc.aweme";
 

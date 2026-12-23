@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "cn.basiker"
+    namespace = "io.github.huazhuchi.dyclean"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "cn.basiker"
+        applicationId = "io.github.huazhuchi.dyclean"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

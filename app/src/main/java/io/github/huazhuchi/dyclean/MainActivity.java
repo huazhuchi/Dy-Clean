@@ -1,4 +1,4 @@
-package cn.basiker;
+package io.github.huazhuchi.dyclean;
 
 import android.app.Activity;
 import android.content.BroadcastReceiver;
